@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Shop Guide · Form in the Making</title>
+  <meta name="claude:search" content="A phone app companion for a college shop safety manual. Students tap through machine pre-use checklists, take chapter quizzes and safety-test practice, study key-term flashcards, and use a bandsaw blade picker plus drill press, mill and lathe speed calculators. Blueprint look matching the book cover: navy, blue and orange outlined stickers on grid paper, with drafting-style lettering for titles.">
+  <meta name="description" content="Companion app for Form in the Making: The Designer's Shop Manual. Pre-use checklists, quizzes, flashcards and speed calculators.">
+  <meta name="theme-color" content="#0e2e5e">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Shop Guide">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black">
+  <link rel="preload" href="fonts/ShopDraft-Bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="app.css">
+</head>
+<body>
+  <header class="hdr blueprint">
+    <button class="hdr-back" id="back" type="button" aria-label="Back" hidden>
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>
+    </button>
+    <h1 class="hdr-title" id="title">Shop Guide</h1>
+  </header>
+
+  <main id="app" class="main" tabindex="-1"></main>
+
+  <nav class="tabs" aria-label="Sections">
+    <a href="#/" data-tab="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg><span>Home</span></a>
+    <a href="#/checklists" data-tab="checklists"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 4h6v3H9zM8.5 13l2.5 2.5 4.5-5"/></svg><span>Checklists</span></a>
+    <a href="#/quizzes" data-tab="quizzes"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.6.3-1 .9-1 1.6V14M12 17.2v.1"/></svg><span>Quizzes</span></a>
+    <a href="#/cards" data-tab="cards"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="7" width="14" height="12" rx="2"/><path d="M7 7V5h12a2 2 0 0 1 2 2v10h-4"/></svg><span>Flashcards</span></a>
+    <a href="#/tools" data-tab="tools"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 16a8 8 0 1 1 16 0"/><path d="M12 16l4-5"/><circle cx="12" cy="16" r="1.2"/></svg><span>Tools</span></a>
+  </nav>
+
+  <script src="data/chapters.js"></script>
+  <script src="data/chapters/ch01.js"></script>
+  <script src="data/chapters/ch02.js"></script>
+  <script src="data/chapters/ch03.js"></script>
+  <script src="data/chapters/ch04.js"></script>
+  <script src="data/chapters/ch05.js"></script>
+  <script src="data/chapters/ch06.js"></script>
+  <script src="data/chapters/ch07.js"></script>
+  <script src="data/chapters/ch08.js"></script>
+  <script src="data/chapters/ch09.js"></script>
+  <script src="data/chapters/ch10.js"></script>
+  <script src="data/chapters/ch11.js"></script>
+  <script src="data/chapters/ch12.js"></script>
+  <script src="data/chapters/ch13.js"></script>
+  <script src="data/chapters/ch14.js"></script>
+  <script src="data/chapters/ch15.js"></script>
+  <script src="data/chapters/ch16.js"></script>
+  <script src="data/chapters/ch17.js"></script>
+  <script src="data/chapters/ch18.js"></script>
+  <script src="data/chapters/ch19.js"></script>
+  <script src="data/chapters/ch20.js"></script>
+  <script src="data/chapters/ch21.js"></script>
+  <script src="data/chapters/ch22.js"></script>
+  <script src="data/chapters/ch23.js"></script>
+  <script src="data/chapters/ch24.js"></script>
+  <script src="data/chapters/ch25.js"></script>
+  <script src="data/chapters/ch26.js"></script>
+  <script src="data/drawings.js"></script>
+  <script src="data/tools.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
